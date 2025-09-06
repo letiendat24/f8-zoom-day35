@@ -1,0 +1,52 @@
+.title-buttons {
+    margin-top: 20px;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.box-buttons {
+
+    margin-bottom: 50px;
+}
+
+.box-buttons button {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.button-heading {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.box-buttons a {
+    color: black;
+}
+
+
+.my-custom-class {
+    background-image: linear-gradient(to right, #2b5876 0%, #4e4376 51%, #2b5876 100%)
+}
+
+.my-custom-class {
+    margin: 10px;
+    padding: 15px 45px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    box-shadow: 0 0 20px #eee;
+    border-radius: 10px;
+    display: block;
+}
+
+.my-custom-class:hover {
+    background-position: right center;
+    /* change the direction of the change here */
+    color: #fff;
+    text-decoration: none;
+}
+

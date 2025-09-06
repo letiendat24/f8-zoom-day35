@@ -1,0 +1,66 @@
+.wrapper {
+    border: 1px solid #ccc;
+    display: inline-block;
+    border-radius: 4px;
+    text-decoration: none;
+    position: relative;
+}
+
+.primary {
+    background: purple;
+    color: white;
+}
+
+.rounded {
+    border-radius: 999px;
+}
+
+.bordered {
+    border-color: none;
+}
+
+// Size
+.small {
+    padding: 2px 12px;
+    font-size: 1.4rem;
+}
+
+.medium {
+    padding: 4px 16px;
+}
+
+.large {
+    padding: 8px 24px;
+    font-size: 1.8rem;
+}
+
+//Disabled
+.disabled {
+    opacity: 50%;
+    pointer-events: none;
+}
+
+.loading {
+    color: transparent;
+    /* Ẩn chữ */
+}
+
+.loading::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 3px solid rgba(210, 25, 25, 0.6);
+    border-top-color: wheat;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

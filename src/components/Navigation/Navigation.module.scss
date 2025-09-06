@@ -1,0 +1,29 @@
+.navContainer {
+    background-color: pink;
+    height: 50px;
+}
+.navContainer ul {
+    width: 60%;
+    display: block;
+    margin: 0 auto;
+}
+.navContainer li{
+    list-style-type: none;
+    display: inline-block;
+}
+.navContainer a{
+    display: block;
+    line-height: 50px;
+    text-decoration: none;
+    color: black;
+    padding: 0 10px;
+}
+.navContainer a.active {
+  background-color: black;
+  color: pink;
+}
+
+.navContainer a:hover:not(.active) {
+  background-color: black;
+  color: pink;
+}

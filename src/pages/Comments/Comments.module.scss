@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+}
+.commentTitle {
+    text-align: center;
+    padding-bottom: 20px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+.commentBox {
+    max-width: 500px;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.comment {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.comment img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.commentContent {
+    flex: 1;
+}
+
+.commentHeader {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.commentHeader span {
+    color: gray;
+    font-weight: normal;
+    margin-left: 8px;
+    font-size: 14px;
+}
+
+.commentBody {
+    margin-bottom: 6px;
+}
+
+.commentTime {
+    font-size: 13px;
+    color: gray;
+}
+
+.commentForm {
+    margin-top: 20px;
+}
+
+.commentForm input,
+.commentForm textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.commentForm button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #007bff;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.commentForm button:hover {
+    background: #0056b3;
+}
+.loadingWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  font-size: 14px;
+  color: #666;
+}

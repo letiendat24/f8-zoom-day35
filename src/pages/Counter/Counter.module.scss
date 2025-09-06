@@ -1,0 +1,65 @@
+.counter-page {
+     margin: 0;
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: linear-gradient(135deg, #74ebd5, #9face6);
+     font-family: Arial, sans-serif;
+ }
+
+ .counter {
+     text-align: center;
+     background: #fff;
+     padding: 40px;
+     border-radius: 20px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+ }
+
+ .countDis {
+     font-size: 4rem;
+     font-weight: 600;
+     margin-bottom: 30px;
+     /* color: #333; */
+     text-align: center;
+ }
+
+ .textResult {
+     font-size: 20px;
+     font-weight: bolder;
+ }
+
+ .btnGroup {
+     margin-top: 20px;
+     display: flex;
+     gap: 15px;
+     justify-content: center;
+ }
+
+ .button-counter {
+     padding: 12px 25px;
+     font-size: 1rem;
+     border: none;
+     border-radius: 12px;
+     cursor: pointer;
+     transition: 0.3s;
+     font-weight: bold;
+     color: #fff;
+ }
+
+ .increase {
+     background: #4CAF50;
+ }
+
+ .decrease {
+     background: #f44336;
+ }
+
+ .reset {
+     background: #2196F3;
+ }
+
+ .button-counter:hover {
+     opacity: 0.8;
+     transform: scale(1.05);
+ }
